@@ -1,0 +1,191 @@
+/* FUENTES DE GOOGLE */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Lato:wght@400;700&display=swap');
+
+/* =================================================================
+   NUEVA PALETA DE COLORES: VERDE BOSQUE Y ARENA
+   ================================================================= */
+:root {
+    --color-primary: #283618;    /* Verde Bosque Oscuro (para títulos y fondos) */
+    --color-secondary: #BC6C25;  /* Naranja Quemado (para botones y acentos) */
+    --color-background: #FEFAE0; /* Crema / Arena (para el fondo principal) */
+    --color-light-bg: #F0EAD6;   /* Crema un poco más oscuro (para tarjetas) */
+    --color-text: #333333;       /* Gris oscuro casi negro (para el texto) */
+    --color-white: #ffffff;
+
+    --font-headings: 'Poppins', sans-serif;
+    --font-body: 'Lato', sans-serif;
+
+    --container-width: 1120px;
+}
+
+/* =================================================================
+   ESTILOS GENERALES
+   ================================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text); /* << TEXTO OSCURO Y LEGIBLE */
+    background-color: var(--color-background); /* << FONDO CREMA */
+}
+
+h1, h2, h3 {
+    font-family: var(--font-headings);
+    color: var(--color-primary); /* << TÍTULOS EN VERDE OSCURO */
+    font-weight: 700;
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.section {
+    padding: 5rem 0;
+}
+
+.section__title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* =================================================================
+   NAVEGACIÓN
+   ================================================================= */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+.nav__logo {
+    font-family: var(--font-headings);
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+.nav__list {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+}
+.nav__link {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 700;
+    transition: color 0.3s;
+}
+.nav__link:hover {
+    color: var(--color-secondary);
+}
+.nav__link--button {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    padding: 0.5rem 1.5rem;
+    border-radius: 2rem;
+}
+.nav__link--button:hover {
+    color: var(--color-white);
+    opacity: 0.9;
+}
+
+
+/* =================================================================
+   SECCIÓN HERO
+   ================================================================= */
+.hero {
+    /* Mantenemos el fondo de esta sección un poco más claro */
+    background-color: var(--color-light-bg);
+    padding: 6rem 0;
+}
+.hero__container {
+    text-align: center;
+}
+.hero__title {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+.hero__description {
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: 0 auto;
+    color: #5c5c5c; /* Un gris un poco más suave para la descripción */
+}
+
+/* =================================================================
+   SECCIÓN DE ACTIVIDADES
+   ================================================================= */
+.activities__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+.activity__card {
+    background-color: var(--color-white); /* << TARJETAS BLANCAS PARA RESALTAR */
+    padding: 2.5rem 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #e0e0e0;
+}
+.activity__card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+.activity__icon {
+    font-size: 4rem;
+    color: var(--color-secondary);
+    margin-bottom: 1.5rem;
+}
+.activity__title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* =================================================================
+   SECCIÓN DEL JUEGO (AHORA VERDE OSCURO)
+   ================================================================= */
+.section--dark {
+    background-color: var(--color-primary); /* << FONDO VERDE OSCURO */
+    color: var(--color-background); /* << TEXTO CLARO SOBRE FONDO OSCURO */
+}
+.section--dark .section__title, .section--dark h3 {
+    color: var(--color-white);
+}
+.section--dark p {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.game__container {
+    display: flex;
+    justify-content: center;
+}
+#game-canvas {
+    background-color: var(--color-background); /* El fondo del juego será crema */
+    border-radius: 0.5rem;
+    border: 3px solid var(--color-secondary);
+}
+
+/* =================================================================
+   FOOTER
+   ================================================================= */
+.footer {
+    background-color: var(--color-light-bg);
+    text-align: center;
+    padding: 2rem 0;
+    font-weight: 700;
+    margin-top: 3rem;
+    border-top: 1px solid #e0e0e0;
+}

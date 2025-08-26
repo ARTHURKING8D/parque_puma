@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parque Turístico del Puma - Actopan, Hidalgo</title>
+    
+    <link rel="stylesheet" href="css/estilos.css">
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Parque del Puma</a>
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#actividades" class="nav__link">Actividades</a></li>
+                <li class="nav__item"><a href="#ubicacion" class="nav__link">Ubicación</a></li>
+                <li class="nav__item"><a href="#juego" class="nav__link nav__link--button">¡Juega!</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__container container">
+                <h1 class="hero__title">La Aventura te Espera en Actopan</h1>
+                <p class="hero__description">Descubre un paraíso natural en el corazón de Hidalgo.</p>
+            </div>
+        </section>
+
+        <section id="actividades" class="section">
+            <div class="container">
+                <h2 class="section__title">Explora Nuestras Actividades</h2>
+                <div class="activities__container">
+                    <div class="activity__card">
+                        <i class='bx bxs-zap activity__icon'></i>
+                        <h3 class="activity__title">Tirolesa Extrema</h3>
+                        <p class="activity__description">Siente la adrenalina volando sobre paisajes increíbles a toda velocidad.</p>
+                    </div>
+                    <div class="activity__card">
+                        <i class='bx bxs-tree activity__icon'></i>
+                        <h3 class="activity__title">Senderismo Guiado</h3>
+                        <p class="activity__description">Explora nuestros senderos y descubre la flora y fauna endémica de la región.</p>
+                    </div>
+                    <div class="activity__card">
+                        <i class='bx bxs-camera-movie activity__icon'></i>
+                        <h3 class="activity__title">Miradores</h3>
+                        <p class="activity__description">Captura las mejores fotografías desde nuestros puntos con vistas espectaculares.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="juego" class="section section--dark">
+            <div class="container">
+                <h2 class="section__title">Nuestro Guardián, el Puma</h2>
+                <p>¿Puedes ayudarlo a recorrer el semidesierto? Presiona **Espacio** para saltar.</p>
+                <div class="game__container">
+                    <canvas id="game-canvas" width="800" height="250"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="ubicacion" class="section">
+            <div class="container">
+                 <h2 class="section__title">Visítanos</h2>
+                 <p>Encuéntranos fácilmente y planea tu próxima aventura en el parque.</p>
+                 </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Parque Turístico del Puma. Desarrollado con ❤️ en Actopan.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
